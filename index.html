@@ -1,0 +1,666 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Divine Villa Resort | Luxury Hospitality</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400&family=Montserrat:wght@200;300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+<base target="_blank">
+</head>
+<body>
+
+    <!-- ============================================
+         NAVIGATION
+         ============================================ -->
+    <nav class="navbar" id="navbar">
+        <a href="#" class="logo">
+       <img src="asset/logo.png" alt="Royal Hotel Logo">
+            <div class="logo-text">Divine <span>Villa</span></div>
+        </a>
+        <div class="nav-links">
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#facilities">Facilities</a>
+            <a href="#accommodation">Accommodation</a>
+            <a href="#gallery">Gallery</a>
+            <a href="#contact">Contact</a>
+            <a href="#booking" class="nav-cta">Book Now</a>
+        </div>
+        <div class="hamburger" id="hamburger">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" id="mobileMenu">
+        <a href="#home" class="mobile-link">Home</a>
+        <a href="#about" class="mobile-link">About</a>
+        <a href="#facilities" class="mobile-link">Facilities</a>
+        <a href="#accommodation" class="mobile-link">Accommodation</a>
+        <a href="#gallery" class="mobile-link">Gallery</a>
+        <a href="#contact" class="mobile-link">Contact</a>
+        <a href="#booking" class="nav-cta mobile-link">Book Now</a>
+    </div>
+
+    <!-- ============================================
+         HERO SECTION - ANIMATED BACKGROUND SLIDESHOW
+         ============================================ -->
+    <section class="hero" id="home">
+            <div class="hero-slide">
+                <img src="asset/welcome.jpg" alt="Tropical Beach Resort Aerial View">
+            </div> 
+            <!-- Slide 2: Tropical Beach Resort Aerial -->
+            <div class="hero-slide">
+                <img src="asset/vrr.jpg" alt="Tropical Beach Resort Aerial View">
+            </div>
+            <!-- Slide 3: Elegant Hotel Interior -->
+            <div class="hero-slide">
+                <img src="asset/firstroom.jpg" alt="Elegant Hotel Lobby Interior">
+            </div>
+            <!-- Slide 4: Luxury Bedroom with Ocean View -->
+            <div class="hero-slide">
+                <img src="asset/secondroom.jpg" alt="Luxury Bedroom with Ocean View">
+            </div>
+        </div>
+
+        <!-- Floating Gold Particles -->
+        <div class="hero-particles">
+            <div class="particle"></div>
+            <div class="particle"></div>
+            <div class="particle"></div>
+            <div class="particle"></div>
+            <div class="particle"></div>
+            <div class="particle"></div>
+            <div class="particle"></div>
+            <div class="particle"></div>
+            <div class="particle"></div>
+            <div class="particle"></div>
+        </div>
+
+        <!-- Gradient Overlay -->
+        <div class="hero-overlay"></div>
+
+        <!-- Animated Line Accent -->
+        <div class="hero-line"></div>
+
+        <!-- Hero Content -->
+        <div class="hero-content">
+            <p class="hero-subtitle">Welcome to Divine Villa Resort</p>
+            <h1 class="hero-title">Experience <span>Bliss</span> and <span>Serenity</span></h1>
+            <p class="hero-tagline">Where Luxury Meets Tranquility</p>
+            <div class="hero-buttons">
+                <a href="#booking" class="btn btn-primary">
+                    <i class="fas fa-calendar-check"></i> Book Now
+                </a>
+                <a href="#about" class="btn btn-outline">
+                    <i class="fas fa-compass"></i> Explore Resort
+                </a>
+            </div>
+        </div>
+
+        <!-- Slide Progress Indicators -->
+        <div class="hero-indicators">
+            <button class="hero-indicator active">
+                <div class="progress"></div>
+            </button>
+            <button class="hero-indicator">
+                <div class="progress"></div>
+            </button>
+            <button class="hero-indicator">
+                <div class="progress"></div>
+            </button>
+            <button class="hero-indicator">
+                <div class="progress"></div>
+            </button>
+        </div>
+
+        <!-- Scroll Down -->
+        <div class="hero-scroll" onclick="document.getElementById('booking').scrollIntoView({behavior:'smooth'})">
+            <span>Scroll Down</span>
+            <i class="fas fa-chevron-down"></i>
+        </div>
+    </section>
+
+    <!-- ============================================
+         3D FLOATING BOOKING WIDGET
+         ============================================ -->
+    <section class="booking-widget-section" id="booking">
+        <div class="booking-widget animate">
+            <div class="booking-field">
+                <label><i class="fas fa-map-marker-alt"></i> Branch</label>
+                <select>
+                    <option>Newark Branch</option>
+                    <option>Irvington Branch</option>
+                    <option>Nigeria Branch</option>
+                </select>
+            </div>
+            <div class="booking-field">
+                <label><i class="fas fa-calendar-alt"></i> Check-in</label>
+                <input type="date">
+            </div>
+            <div class="booking-field">
+                <label><i class="fas fa-calendar-check"></i> Check-out</label>
+                <input type="date">
+            </div>
+            <div class="booking-field">
+                <label><i class="fas fa-user-friends"></i> Guests</label>
+                <select>
+                    <option>1 Guest</option>
+                    <option>2 Guests</option>
+                    <option>3 Guests</option>
+                    <option>4 Guests</option>
+                    <option>5+ Guests</option>
+                </select>
+            </div>
+            <button class="booking-btn">
+                <i class="fas fa-search"></i> Check Availability
+            </button>
+        </div>
+    </section>
+
+    <!-- ============================================
+         QUICK GALLERY
+         ============================================ -->
+    <section class="gallery-section section" id="gallery">
+        <div class="section-header animate">
+            <span class="section-label">Gallery</span>
+            <h2 class="section-title">A Glimpse of <span>Paradise</span></h2>
+            <p class="section-desc">Discover the beauty and elegance that awaits you at Divine Villa Resort</p>
+        </div>
+        <div class="gallery-grid">
+            <div class="gallery-item animate">
+                <img src="asset/pih.jpg" alt="Resort Pool" loading="lazy">
+                <span>Divine villa room</span>
+            </div>
+            <div class="gallery-item animate animate-delay-1">
+                <img src="asset/peace.jpg" alt="Resort Exterior" loading="lazy">
+                <span>Ambient Atmosphere</span>
+            </div>
+            <div class="gallery-item animate animate-delay-2">
+                <img src="asset/room.jpg" alt="Beach View" loading="lazy">
+                <span>Cozy Rooms</span>
+            </div>
+            <div class="gallery-item animate animate-delay-3">
+                <img src="asset/firstroom.jpg" alt="Interior" loading="lazy">
+                <span>convinient room</span>
+            </div>
+            <div class="gallery-item animate animate-delay-4">
+                <img src="asset/secondroom.jpg" alt="Suite" loading="lazy">
+                <span>Luxury Suite</span>
+            </div>
+            <div class="gallery-item animate animate-delay-5">
+                <img src="https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?w=600&q=80" alt="Dining" loading="lazy">
+                <span>Fine Dining</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================
+         RESORT SHOWCASE VIDEO SECTION
+         ============================================ -->
+    <section class="showcase-section">
+        <div class="showcase-video-container">
+    
+         <video  muted playsinline>
+        <source src="asset/hotel.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+        </video>
+       
+        
+
+            <!-- Placeholder shown when no video is loaded -->
+            <div class="showcase-video-placeholder">
+                <div class="placeholder-text">
+                    <i class="fas fa-film"></i>
+                    <h3>Resort Showcase Video</h3>
+                    <p>Click the play button to load the video<br>or replace the source in the HTML</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="showcase-overlay"></div>
+
+        <div class="showcase-content animate">
+            <h2>Experience the Divine</h2>
+            <p>Where Every Moment is Unforgettable</p>
+            <button class="play-btn" title="Load Video">
+                <i class="fas fa-play"></i>
+            </button>
+        </div>
+    </section>
+
+    <!-- ============================================
+         ABOUT DIVINE VILLA RESORT
+         ============================================ -->
+    <section class="about-section section" id="about">
+        <div class="about-grid">
+            <div class="about-images animate">
+                <div class="about-img">
+                    <img src="asset/h10.jpeg" alt="Resort Aerial View" loading="lazy">
+                </div>
+                <div class="about-img">
+                    <img src="asset/h12.jpeg" alt="Resort Detail" loading="lazy">
+                </div>
+                <div class="about-img">
+                    <img src="asset/c (1).webp" alt="Resort Interior" loading="lazy">
+                </div>
+            </div>
+            <div class="about-content animate">
+                <span class="section-label">About Us</span>
+                <h2>Welcome to Divine Villa<span>Resort</span></h2>
+                <p>Welcome to Divine Villa and Resort Guest House, where luxury meets serenity. Nestled in the heart of New Jersey USA and Abia State our property offers a tranquil escape for those seeking a harmonious blend of comfort and elegance.</p>
+                <p>At Divine Villa and Resort Guest House, we take pride in providing an unparalleled guest experience. Our meticulously designed accommodations are thoughtfully curated to cater to the needs of both leisure and business travelers. Immerse yourself in the opulence of our well-appointed rooms, each adorned with modern amenities and adorned with tasteful decor.</p>
+                <p>Our dedicated team is committed to ensuring your stay is not only memorable but truly divine. Whether you’re here for a weekend getaway, a family vacation, or a business retreat, our attentive staff is at your service, ready to make your stay seamless and enjoyable.</p>
+                <div class="about-stats">
+                    <div class="stat">
+                        <h3>15+</h3>
+                        <p>Years of Excellence</p>
+                    </div>
+                    <div class="stat">
+                        <h3>3</h3>
+                        <p>Global Locations</p>
+                    </div>
+                    <div class="stat">
+                        <h3>5000+</h3>
+                        <p>Happy Guests</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================
+         OUR FACILITIES
+         ============================================ -->
+    <section class="facilities-section section" id="facilities">
+        <div class="section-header animate">
+            <span class="section-label">Amenities</span>
+            <h2 class="section-title">Our <span>Facilities</span></h2>
+            <p class="section-desc">World-class amenities designed for your comfort and convenience</p>
+        </div>
+        <div class="facilities-grid">
+            <div class="facility-card animate">
+                <div class="facility-icon"><i class="fas fa-utensils"></i></div>
+                <h3>Fine Dining</h3>
+                <p>Gourmet cuisine crafted by world-renowned chefs</p>
+            </div>
+            <div class="facility-card animate animate-delay-1">
+                <div class="facility-icon"><i class="fas fa-couch"></i></div>
+                <h3>Guest Lounge</h3>
+                <p>Elegant spaces for relaxation and socializing</p>
+            </div>
+            <div class="facility-card animate animate-delay-2">
+                <div class="facility-icon"><i class="fas fa-glass-martini-alt"></i></div>
+                <h3>VIP Bar</h3>
+                <p>Premium beverages in an exclusive setting</p>
+            </div>
+            <div class="facility-card animate animate-delay-3">
+                <div class="facility-icon"><i class="fas fa-bed"></i></div>
+                <h3>Executive Rooms</h3>
+                <p>Luxurious accommodations with premium amenities</p>
+            </div>
+            <div class="facility-card animate animate-delay-4">
+                <div class="facility-icon"><i class="fas fa-wifi"></i></div>
+                <h3>Free Wi-Fi</h3>
+                <p>High-speed internet throughout the resort</p>
+            </div>
+            <div class="facility-card animate animate-delay-5">
+                <div class="facility-icon"><i class="fas fa-car"></i></div>
+                <h3>Secure Parking</h3>
+                <p>Safe and convenient parking for all guests</p>
+            </div>
+            <div class="facility-card animate">
+                <div class="facility-icon"><i class="fas fa-concierge-bell"></i></div>
+                <h3>Room Service</h3>
+                <p>24-hour in-room dining at your convenience</p>
+            </div>
+            <div class="facility-card animate animate-delay-1">
+                <div class="facility-icon"><i class="fas fa-headset"></i></div>
+                <h3>24/7 Reception</h3>
+                <p>Round-the-clock assistance for all your needs</p>
+            </div>
+            <div class="facility-card animate animate-delay-2">
+                <div class="facility-icon"><i class="fas fa-briefcase"></i></div>
+                <h3>Business Facilities</h3>
+                <p>Modern meeting rooms and conference spaces</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================
+         ACCOMMODATION
+         ============================================ -->
+    <section class="accommodation-section section" id="accommodation">
+        <div class="section-header animate">
+            <span class="section-label">Stay With Us</span>
+            <h2 class="section-title">Popular <span>Rooms</span></h2>
+            <p class="section-desc">Choose from our collection of exquisite rooms and suites</p>
+        </div>
+        <div class="rooms-grid">
+            <div class="room-card animate">
+                <div class="room-img">
+                    <span class="room-badge">Popular</span>
+                    <img src="asset/c.webp" alt="Glamour Room" loading="lazy">
+                </div>
+                <div class="room-info">
+                    <h3>Glamour Room</h3>
+                    <p>Stylish elegance with modern amenities and panoramic views</p>
+                    <div class="room-price">
+                        <span class="price">$299</span>
+                        <span class="per-night">/night</span>
+                    </div>
+                </div>
+            </div>
+            <div class="room-card animate animate-delay-1">
+                <div class="room-img">
+                    <span class="room-badge">Premium</span>
+                    <img src="asset/h6.png" alt="Executive Room" loading="lazy">
+                </div>
+                <div class="room-info">
+                    <h3>Executive Room</h3>
+                    <p>Spacious luxury designed for business and leisure travelers</p>
+                    <div class="room-price">
+                        <span class="price">$399</span>
+                        <span class="per-night">/night</span>
+                    </div>
+                </div>
+            </div>
+            <div class="room-card animate animate-delay-2">
+                <div class="room-img">
+                    <span class="room-badge">Best Value</span>
+                    <img src="asset/1715666378_5d589975ef261f7eba2f.jpg" alt="Deluxe Room" loading="lazy">
+                </div>
+                <div class="room-info">
+                    <h3>Deluxe Room</h3>
+                    <p>Comfortable elegance with premium furnishings and amenities</p>
+                    <div class="room-price">
+                        <span class="price">$249</span>
+                        <span class="per-night">/night</span>
+                    </div>
+                </div>
+            </div>
+            <div class="room-card animate animate-delay-3">
+                <div class="room-img">
+                    <span class="room-badge">Family</span>
+                    <img src="asset/1715666378_731b83cec7f5139a6d30.jpg" alt="Family Suite" loading="lazy">
+                </div>
+                <div class="room-info">
+                    <h3>Family Suite</h3>
+                    <p>Generous space perfect for families with children</p>
+                    <div class="room-price">
+                        <span class="price">$499</span>
+                        <span class="per-night">/night</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <a href=""><button class="view-more-btn">View More Rooms</button></a>
+    </section>
+
+    <!-- ============================================
+         FEATURED EXPERIENCES
+         ============================================ -->
+    <section class="experiences-section section">
+        <div class="section-header animate">
+            <span class="section-label">Experiences</span>
+            <h2 class="section-title">Featured <span>Experiences</span></h2>
+            <p class="section-desc">Curated moments that make your stay truly unforgettable</p>
+        </div>
+        <div class="experiences-grid">
+            <div class="experience-card animate">
+                <img src="asset/room.jpg" alt="Cozy Rooms" loading="lazy">
+                <div class="experience-arrow"><i class="fas fa-arrow-right"></i></div>
+                <div class="experience-content">
+                    <h3>Cozy Rooms</h3>
+                    <p>Intimate spaces designed for ultimate relaxation and comfort</p>
+                </div>
+            </div>
+            <div class="experience-card animate animate-delay-1">
+                <img src="asset/bar.jpg" alt="The Velvet Bar" loading="lazy">
+                <div class="experience-arrow"><i class="fas fa-arrow-right"></i></div>
+                <div class="experience-content">
+                    <h3>The Velvet Bar</h3>
+                    <p>Sophisticated cocktails in an intimate atmosphere</p>
+                </div>
+            </div>
+            <div class="experience-card animate animate-delay-2">
+                <img src="asset/food.jpg" alt="Fine Dining" loading="lazy">
+                <div class="experience-arrow"><i class="fas fa-arrow-right"></i></div>
+                <div class="experience-content">
+                    <h3>Fine Dining</h3>
+                    <p>Culinary masterpieces from award-winning chefs</p>
+                </div>
+            </div>
+            <div class="experience-card animate animate-delay-3">
+                <img src="https://images.unsplash.com/photo-1544161515-4ab6ce6db874?w=600&q=80" alt="Relaxation Areas" loading="lazy">
+                <div class="experience-arrow"><i class="fas fa-arrow-right"></i></div>
+                <div class="experience-content">
+                    <h3>Relaxation Areas</h3>
+                    <p>Serene spaces for meditation and rejuvenation</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================
+         WHY CHOOSE US
+         ============================================ -->
+    <section class="why-section section">
+        <div class="section-header animate">
+            <span class="section-label">Why Us</span>
+            <h2 class="section-title">Why Choose Divine Villa <span>Resort</span></h2>
+            <p class="section-desc">Experience the difference that sets us apart</p>
+        </div>
+        <div class="why-grid">
+            <div class="why-card animate">
+                <div class="why-icon"><i class="fas fa-hotel"></i></div>
+                <h3>Luxury Accommodation</h3>
+                <p>Meticulously designed rooms with premium furnishings and modern amenities for an unparalleled stay.</p>
+            </div>
+            <div class="why-card animate animate-delay-1">
+                <div class="why-icon"><i class="fas fa-hand-holding-heart"></i></div>
+                <h3>Exceptional Hospitality</h3>
+                <p>Our dedicated staff goes above and beyond to ensure every guest feels truly valued and cared for.</p>
+            </div>
+            <div class="why-card animate animate-delay-2">
+                <div class="why-icon"><i class="fas fa-map-marker-alt"></i></div>
+                <h3>Prime Locations</h3>
+                <p>Strategically located in vibrant cities and serene landscapes for the perfect getaway experience.</p>
+            </div>
+            <div class="why-card animate">
+                <div class="why-icon"><i class="fas fa-leaf"></i></div>
+                <h3>Peaceful Environment</h3>
+                <p>Tranquil surroundings designed to help you disconnect from the world and reconnect with yourself.</p>
+            </div>
+            <div class="why-card animate animate-delay-1">
+                <div class="why-icon"><i class="fas fa-utensils"></i></div>
+                <h3>Premium Dining</h3>
+                <p>Exquisite culinary experiences featuring locally sourced ingredients and international flavors.</p>
+            </div>
+            <div class="why-card animate animate-delay-2">
+                <div class="why-icon"><i class="fas fa-user-tie"></i></div>
+                <h3>Personalized Service</h3>
+                <p>Tailored experiences crafted to meet your unique preferences and exceed every expectation.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================
+         CUSTOMER TESTIMONIES
+         ============================================ -->
+    <section class="testimonials-section section">
+        <div class="section-header animate">
+            <span class="section-label">Testimonials</span>
+            <h2 class="section-title">What Our <span>Guests</span> Say</h2>
+            <p class="section-desc">Real stories from our valued guests</p>
+        </div>
+        <div class="testimonials-carousel">
+            <button class="carousel-nav prev" onclick="prevTestimonial()">
+                <i class="fas fa-chevron-left"></i>
+            </button>
+            <div class="testimonial-card animate" id="testimonialCard">
+                <div class="testimonial-stars" id="testimonialStars">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                </div>
+                <p class="testimonial-quote" id="testimonialQuote">
+                    An absolutely divine experience from start to finish. The attention to detail, the warm hospitality, and the stunning ambiance made our anniversary truly unforgettable. We cannot wait to return.
+                </p>
+                <div class="testimonial-author">
+                    <img src="asset/fello.webp" alt="Sarah Mitchell" class="testimonial-avatar" id="testimonialAvatar" loading="lazy">
+                    <div class="testimonial-author-info">
+                        <h4 id="testimonialName">Sarah Mitchell</h4>
+                        <p id="testimonialLocation">abia Nigeria</p>
+                    </div>
+                </div>
+            </div>
+            <button class="carousel-nav next" onclick="nextTestimonial()">
+                <i class="fas fa-chevron-right"></i>
+            </button>
+            <div class="carousel-dots">
+                <button class="carousel-dot active" onclick="goToTestimonial(0)"></button>
+                <button class="carousel-dot" onclick="goToTestimonial(1)"></button>
+                <button class="carousel-dot" onclick="goToTestimonial(2)"></button>
+                <button class="carousel-dot" onclick="goToTestimonial(3)"></button>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================
+         CONTACT & LOCATIONS
+         ============================================ -->
+    <section class="contact-section section" id="contact">
+        <div class="section-header animate">
+            <span class="section-label">Get In Touch</span>
+            <h2 class="section-title">Contact & <span>Locations</span></h2>
+            <p class="section-desc">We are here to assist you with any inquiries or reservations</p>
+        </div>
+        <div class="contact-grid">
+            <div class="contact-map animate">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3022.9!2d-74.2!3d40.7!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zNDDCsDQyJzAwLjAiTiA3NMKwMTInMDAuMCJX!5e0!3m2!1sen!2sus!4v1600000000000!5m2!1sen!2sus" allowfullscreen="" loading="lazy"></iframe>
+            </div>
+            <div class="contact-info animate">
+                <h3>Our Locations</h3>
+                <div class="location-card">
+                    <h4><i class="fas fa-map-marker-alt location-icon"></i>Newark Branch</h4>
+                    <p>65–67 Sherman Avenue,<br>Newark, NJ 07114, USA</p>
+                </div>
+                <div class="location-card">
+                    <h4><i class="fas fa-map-marker-alt location-icon"></i>Irvington Branch</h4>
+                    <p>156 Harper Avenue,<br>Irvington, NJ 07111, USA</p>
+                </div>
+                <div class="location-card">
+                    <h4><i class="fas fa-map-marker-alt location-icon"></i>Nigeria Branch</h4>
+                    <p>Plot 5, Elu-Elu Umuezeukwu Umuigu,<br>Ikwuano LGA, Abia State, Nigeria</p>
+                </div>
+                <div class="contact-actions">
+                    <a href="https://wa.me/1234567890" class="contact-btn whatsapp">
+                        <i class="fab fa-whatsapp"></i> WhatsApp
+                    </a>
+                    <a href="tel:+1234567890" class="contact-btn call">
+                        <i class="fas fa-phone"></i> Call Now
+                    </a>
+                </div>
+                <div class="contact-form">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label>Full Name</label>
+                            <input type="text" placeholder="Your name">
+                        </div>
+                        <div class="form-group">
+                            <label>Email</label>
+                            <input type="email" placeholder="Your email">
+                        </div>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label>Phone</label>
+                            <input type="tel" placeholder="Your phone">
+                        </div>
+                        <div class="form-group">
+                            <label>Subject</label>
+                            <input type="text" placeholder="Subject">
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label>Message</label>
+                        <textarea placeholder="Your message..."></textarea>
+                    </div>
+                    <button class="submit-btn">Send Message</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================
+         FOOTER
+         ============================================ -->
+    <footer class="footer">
+        <div class="footer-grid">
+            <div class="footer-brand">
+                <a href="#" class="logo">
+                    <div class="logo-text">Divine <span>Villa</span></div>
+                </a>
+                <p>Experience luxury, serenity, and unparalleled hospitality at Divine Villa Resort. Your perfect getaway awaits across our three global locations.</p>
+                <div class="footer-social">
+                    <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                    <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                    <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                </div>
+            </div>
+            <div class="footer-column">
+                <h4>Quick Links</h4>
+                <a href="#home">Home</a>
+                <a href="#about">About Us</a>
+                <a href="#facilities">Facilities</a>
+                <a href="#accommodation">Accommodation</a>
+            </div>
+            <div class="footer-column">
+                <h4>Explore</h4>
+                <a href="#gallery">Gallery</a>
+                <a href="#contact">Contact</a>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Terms of Service</a>
+            </div>
+            <div class="footer-column">
+                <h4>Contact</h4>
+                <a href="tel:+1234567890">+1 (234) 567-890</a>
+                <a href="mailto:info@divinevilla.com">info@divinevilla.com</a>
+                <a href="#">Newark, NJ</a>
+                <a href="#">Abia State, Nigeria</a>
+            </div>
+            <div class="footer-newsletter">
+                <h4>Newsletter</h4>
+                <p>Subscribe to receive exclusive offers, updates, and travel inspiration.</p>
+                <div class="newsletter-form">
+                    <input type="email" placeholder="Your email address">
+                    <button aria-label="Subscribe"><i class="fas fa-paper-plane"></i></button>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>Copyright &copy; 2026 Divine Villa Resort. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Custom JavaScript -->
+    <script src="script.js"></script>
+
+</body>
+</html>
